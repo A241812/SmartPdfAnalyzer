@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head >
+        <meta name ="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Pdf Analyzer</title>
+        <link rel ="stylesheet" href ="style.css">
+    </head>
+    <body>
+        <div class="app">
+          <aside class="sidebar">  
+        <main class ="container">
+        <h1> Smart Pdf Analyzer</h1>
+        <button class ="menu-Btn" id="HomeTab">HOME</button><br>
+        <button class="menu-Btn" id="recentTab">Recent Files</button><br>
+        <button class="menu-Btn" id="historyTab">History</button><br>
+        <button class="menu-Btn" id="settingsTab">Settings</button><br>
+        <button class="menu-Btn" id="aboutTab">About</button><br>
+        </aside>
+        <main class="content">
+        <button id ="themeBtn">Drak-Mode</button>
+        <p class="animation">Analyze your PDF directly in the browser.</p>
+        <input type ="file" id="pdfFile" accept=".pdf">
+        <div id="fileInfo" class="card"></div>
+        <canvas id="pdfCanvas"></canvas>
+        <div id ="navigation" >
+            <button id ="prevBtn" class="prevBtn">Privious</button>
+            <span id ="pageInfo">Page 1 of 1</span>
+            <button id ="nextBtn" class="nextBtn" >Next</button>
+            <button id = "zoomOut" class="zoomOut"> - Zoom Out</button>
+            <span id="zoomLevel">100%</span>
+            <button id ="zoomIn" class="zoomIn">+Zoom In</button>
+        </div>
+        <h2>Sreach in pdf</h2>
+        <input type ="text" id="searchInput" placeholder="Enter word">
+        <button id="searchBtn">Search</button>
+        <p id="searchResult" class="card"></p>
+        <h2> PDF Statistics</h2>
+        <button id="downloadReport">Download-Report</button>
+        <h2>Image to PDF Converter</h2>
+        <input type="file" id="imageFile" accept="image/*">
+        <button id="convertImage">Convert to PDF</button>
+        <div class="dashboard">
+           <div id="statistics" class="card">
+                <p>Total Pages : <span id="totalPages">0</span></p>
+                <p>Total Words : <span id="totalWords">0</span></p>
+                <p>Total Characters : <span id="totalCharacters">0</span></p>  
+                <p>Reading Time : <span id="readingTime">0</span></p>  
+                <p>Average Word per page : <span id="averageWordPerPage">0</span></p>   
+           </div>
+           <h2>PDF Meatadata</h2>
+           <div id="metadata" class="card"></div>
+        </div>
+        
+        <p id="pageInfo"></p>
+        <button class="upload-button" alt="upload-button">Upload-PDF</button>
+        <script src ="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+        <script src ="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+        <script src ="script.js"></script>
+    </div>
+        </main>
+      </main>  
+    </body>
+</html>
